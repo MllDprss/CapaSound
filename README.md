@@ -4,4 +4,8 @@ Bot Discord per le maratone di Caparezza (in lavorazione).
 
 ## Avvio
 
-Per ora non lo so
+```bash
+cp .env.example .env   # compila DISCORD_TOKEN
+npm install
+npm start
+```
